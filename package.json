@@ -1,0 +1,54 @@
+{
+  "name": "emdash-plugin-password-auth",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Two-stage PBKDF2 email + password auth provider and admin plugin for EmDash CMS, tuned for Cloudflare Workers Free (10 ms CPU limit).",
+  "keywords": [
+    "emdash",
+    "emdash-plugin",
+    "astro",
+    "cloudflare-workers",
+    "authentication",
+    "pbkdf2",
+    "password"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VUXXE/emdash-plugin-password-auth.git"
+  },
+  "homepage": "https://github.com/VUXXE/emdash-plugin-password-auth#readme",
+  "bugs": {
+    "url": "https://github.com/VUXXE/emdash-plugin-password-auth/issues"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./admin": "./src/admin.tsx",
+    "./plugin": "./src/plugin.ts",
+    "./plugin-admin": "./src/plugin-admin.tsx",
+    "./hash": "./src/hash.js",
+    "./routes/login": "./src/routes/login.ts",
+    "./routes/set": "./src/routes/set.ts",
+    "./routes/setup": "./src/routes/setup.ts"
+  },
+  "bin": {
+    "emdash-password-set": "./scripts/set-password.mjs"
+  },
+  "files": [
+    "src",
+    "scripts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "password:set": "node scripts/set-password.mjs"
+  },
+  "peerDependencies": {
+    "astro": ">=6.0.0",
+    "emdash": ">=1.0.0",
+    "react": ">=18"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
